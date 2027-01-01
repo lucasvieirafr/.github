@@ -63,11 +63,4 @@ To report a security issue, write to [legal@lucasvieira.fr](mailto:legal@lucasvi
 
 The Lucas Vieira name and logo are protected. Follow the [brand licence](https://brand.lucasvieira.fr/license/) to use them; for any other use, write to [legal@lucasvieira.fr](mailto:legal@lucasvieira.fr).
 
-<p align="center">
-  <a href="https://lucasvieira.fr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://brand.lucasvieira.fr/badges/hosted-in-europe-lucas-vieira-dark.svg">
-      <img alt="Hébergé en Europe par Lucas Vieira" height="44" src="https://brand.lucasvieira.fr/badges/hosted-in-europe-lucas-vieira-light.svg">
-    </picture>
-  </a>
-</p>
+<p align="center">© 2027 <a href="https://lucasvieira.fr">Lucas Vieira</a></p>
